@@ -1,0 +1,100 @@
+/* ==========================================================================
+   Bar and Bangle! — Theme
+   Every colour, font, size, spacing and timing value lives here.
+   Change the look of the whole site by editing this file only.
+   ========================================================================== */
+
+/* Fonts. To swap, change this URL and the --font-* variables below.
+   Alternatives that suit the brand: "Bagel Fat One" (bubble),
+   "Abril Fatface" (chunky serif), "Playfair Display" (classic luxury). */
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..900,0..100&family=Jost:wght@300;400;500&display=swap");
+
+:root {
+  /* ---------- Colour: base (taken from the logo background) ---------- */
+  --color-bg: #1d040c;            /* page background, deep plum-black */
+  --color-bg-raised: #2a0917;     /* header, cards, panels */
+  --color-bg-deep: #14020a;       /* footer */
+  --color-purple: #4b1452;        /* deep purple accent surfaces */
+  --color-line: rgba(232, 196, 120, 0.22); /* hairline borders */
+  --color-header-bg: rgba(29, 4, 12, 0.88);        /* header, see-through */
+  --color-header-bg-scrolled: rgba(29, 4, 12, 0.96);
+
+  /* ---------- Colour: text ---------- */
+  --color-text: #f7ecdf;          /* main ivory text */
+  --color-text-muted: #cdb7c0;    /* secondary text */
+  --color-text-on-gold: #1d040c;  /* text placed on gold buttons */
+
+  /* ---------- Colour: accents ---------- */
+  --color-gold: #e3bb62;
+  --color-gold-light: #fff1c4;
+  --color-gold-deep: #9a6a1c;
+  --color-pink: #ff4fae;          /* hot pink */
+  --color-pink-soft: #ffb3da;
+  --color-silver: #dcd8e4;
+  --color-focus: #ff4fae;         /* keyboard focus ring */
+
+  /* ---------- Gradients: gloss & shimmer ---------- */
+  --gradient-gold: linear-gradient(
+    120deg,
+    #8f5d16 0%, #e3bb62 22%, #fff1c4 40%, #e8b84f 58%, #9a6a1c 80%, #e3bb62 100%
+  );
+  --gradient-pink: linear-gradient(120deg, #c2187a 0%, #ff4fae 45%, #ffc4e4 60%, #ff4fae 100%);
+  --gradient-silver: linear-gradient(120deg, #9d98a8 0%, #f4f2f8 45%, #bdb8c8 70%, #f4f2f8 100%);
+  --gradient-hero-overlay: linear-gradient(
+    to top, rgba(20, 2, 10, 0.92) 0%, rgba(20, 2, 10, 0.45) 45%, rgba(20, 2, 10, 0.15) 100%
+  );
+
+  /* ---------- Typography ---------- */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --font-display-weight: 800;
+  --font-display-soft: 100;       /* 0 = sharp serif, 100 = soft, bubbly */
+  --font-body-weight: 300;
+
+  --text-xs: 0.72rem;             /* nav, labels */
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.2rem;
+  --text-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --text-2xl: clamp(2rem, 1.5rem + 2.4vw, 3.25rem);
+  --text-3xl: clamp(2.6rem, 1.6rem + 5vw, 5.5rem);   /* hero */
+
+  --tracking-wide: 0.22em;        /* uppercase nav and labels */
+  --tracking-normal: 0.01em;
+  --leading-tight: 1.05;
+  --leading-body: 1.7;
+
+  /* ---------- Spacing ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: clamp(4.5rem, 3rem + 6vw, 8rem);        /* between sections */
+  --gutter: clamp(1rem, 0.5rem + 3vw, 3rem);          /* page side padding */
+  --max-width: 1440px;
+  --max-width-text: 40rem;
+
+  /* ---------- Shape ---------- */
+  --radius-sm: 2px;
+  --radius-pill: 999px;
+  --header-height: 72px;
+  --header-height-mobile: 60px;
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --duration-fast: 200ms;
+  --duration-base: 450ms;
+  --duration-slow: 900ms;
+  --duration-image: 1400ms;       /* slow zoom on image hover */
+  --duration-shimmer: 7s;         /* gold text shimmer loop */
+  --image-hover-scale: 1.045;
+
+  /* ---------- Shadows ---------- */
+  --shadow-gloss: inset 0 1px 0 rgba(255, 255, 255, 0.55), inset 0 -2px 6px rgba(90, 50, 0, 0.35);
+  --shadow-glow: 0 10px 30px -10px rgba(227, 187, 98, 0.55);
+  --shadow-glow-pink: 0 10px 30px -10px rgba(255, 79, 174, 0.6);
+}
