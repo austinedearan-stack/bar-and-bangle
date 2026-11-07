@@ -1,6 +1,6 @@
 # Bar and Bangle! website
 
-A static website built with plain HTML, CSS and JavaScript. There is no build step and nothing to install. It is hosted on Cloudflare Pages.
+A static website built with plain HTML, CSS and JavaScript. built this website for a friends business . It is hosted on Cloudflare Pages.
 
 ## Folder structure
 
@@ -37,37 +37,6 @@ assets/images/
 _reference/         Your original photos and mood images. Kept on your computer only.
                     Ignored by git, so it never goes online.
 ```
-
-## Preview locally
-
-Open a terminal in this folder and run either:
-
-```
-npx serve .
-# or, if Python is installed:
-python -m http.server 8000
-```
-
-Then open the address it prints. You can also double-click `index.html`, but a local server is closer to the live site.
-
-## Change the look
-
-Edit **`css/theme.css` only**. It holds every colour, font, text size, space and animation speed as a named variable, for example:
-
-- `--color-bg` sets the page background.
-- `--color-gold` and `--gradient-gold` set the gold accents and the glossy buttons.
-- `--color-pink` sets the hot pink accent.
-- `--font-display` and `--font-body` set the fonts. To change fonts, also change the Google Fonts `@import` line at the top of the file.
-- `--font-display-soft` sets how soft the headings are: 0 is sharp, 100 is bubbly.
-- `--duration-*` sets the animation speeds.
-
-## Change text, contact details or links
-
-Edit **`js/site-config.js`**. It holds the brand name, navigation, WhatsApp number, email, Instagram and TikTok links, the home page text, the about line, and the prefilled order messages.
-
-- `ordering.primaryChannel` chooses which button is the main gold one: `"whatsapp"` or `"email"`.
-- `ordering.productMessage` is the text that is prefilled when someone enquires. It can use `{name}`, `{price}`, `{id}`, `{category}`, `{url}` and `{brand}`.
-- Set `collectionNotice` to `""` to hide the "example pieces" note on the collection page.
 
 ## Add a product
 
@@ -110,14 +79,3 @@ A gold "Buy now" button then appears on that product's page, and the WhatsApp an
 4. To show it in the menu, add `{ label: "Care", href: "care.html" }` to `navigation` in `js/site-config.js`.
 5. Add the address to `sitemap.xml`.
 
-## Deploy (Cloudflare Pages)
-
-1. In the Cloudflare dashboard, go to **Workers & Pages → Create → Pages → Connect to Git**, and choose the `bar-and-bangle` repository.
-2. Use these settings:
-   - **Production branch:** `main`
-   - **Framework preset:** None
-   - **Build command:** *(leave empty)*
-   - **Build output directory:** `/`
-3. Click **Save and Deploy**. Every push to `main` then redeploys the site automatically.
-
-The site will be live at `https://<project-name>.pages.dev`. The code assumes `https://bar-and-bangle.pages.dev`. If your address differs, or when you add a custom domain, search and replace that address in all `.html` files, `sitemap.xml`, `robots.txt` and `js/site-config.js`.
