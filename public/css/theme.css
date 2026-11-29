@@ -38,6 +38,19 @@
   --display-tracking: -0.01em;
   --rule: 1px solid var(--line-strong);
   --gold-gloss: linear-gradient(120deg, #8f5d16 0%, #e3bb62 22%, #fff1c4 40%, #e8b84f 58%, #9a6a1c 80%, #e3bb62 100%);
+  --btn-inset: inset 0 1px 0 rgba(255, 255, 255, 0.55), inset 0 -2px 6px rgba(90, 50, 0, 0.35);
+  --hero-c: #b3197c;
+  --plate-ring: #f0cf7d;
+  --ticker-bg: #3d1045;
+  --ticker-accent: #ffd98a;
+  --f0: #1590b0;
+  --f1: #c48414;
+  --f2: #7a4fd0;
+  --f3: #109a6a;
+  --f4: #d9542f;
+  --f5: #9a9318;
+  --f6: #d92685;
+  --f7: #17988d;
   color-scheme: dark;
 }
 

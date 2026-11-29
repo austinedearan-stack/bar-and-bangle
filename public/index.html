@@ -11,6 +11,7 @@
   <script src="/js/layout.js"></script>
   <link rel="stylesheet" href="/css/site.css">
   <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/fx.css">
 </head>
 <body>
   <site-header></site-header>
@@ -19,22 +20,31 @@
     <section class="hero">
       <div class="wrap">
         <div>
-          <p class="eyebrow">Bangles &amp; arm cuffs</p>
+          <p class="status-pill" id="hero-status" hidden><span class="ping"></span><span class="num" data-stat="stock"></span><span class="sep">·</span><span class="num" data-stat="price"></span></p>
           <h1 class="brand-title">Bar and Bangle!</h1>
           <p class="hero-lead">Enamel, acrylic and cloisonné bangles, and wire arm cuffs.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="/shop">Shop the collection</a>
             <a class="btn btn-outline" href="/contact">Contact</a>
           </div>
-          <dl class="hero-meta" id="hero-meta" hidden>
-            <div><dt>In stock</dt><dd class="num" data-stat="stock"></dd></div>
-            <div><dt>Price from</dt><dd class="num" data-stat="price"></dd></div>
-            <div><dt>Categories</dt><dd class="num" data-stat="categories"></dd></div>
-          </dl>
         </div>
         <div class="hero-image" id="hero-media">
           <img src="/assets/images/products/enamel-bangles-stack.jpg" alt="Two tall stacks of glossy enamel bangles in pink, turquoise and lilac, set with rhinestones" fetchpriority="high">
         </div>
+      </div>
+    </section>
+    <div class="ticker" id="ticker" hidden></div>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>Shop by category</h2>
+            <p>Every category has its colour.</p>
+          </div>
+          <a class="link-arrow" href="/shop">Shop all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="pick-grid" id="categories"></div>
       </div>
     </section>
 
@@ -42,13 +52,6 @@
       <div class="wrap">
         <div class="section-head"><h2>Shop by colour</h2></div>
         <div class="colour-picks" id="colour-picks"></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="section-head"><h2>Shop by category</h2></div>
-        <div class="category-list" id="categories"></div>
       </div>
     </section>
 
@@ -64,12 +67,15 @@
 
     <section class="section">
       <div class="wrap">
-        <div class="statement">
+        <div class="statement cfield">
           <img src="/assets/images/logo.jpg" alt="Bar and Bangle! logo: gold balloon lettering above a gold leopard" loading="lazy">
           <div>
             <p class="eyebrow">The house</p>
             <p class="statement-text">We had a vision, luxury.</p>
-            <a class="link-arrow" href="/about">About us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="/about">About us</a>
+              <a class="btn btn-outline" href="/contact">Contact</a>
+            </div>
           </div>
         </div>
       </div>

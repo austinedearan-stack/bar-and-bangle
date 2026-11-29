@@ -1,3 +1,5 @@
+import { reveal } from "./fx.js";
+
 export const BRAND = window.BRAND;
 
 const HUES = 8;
@@ -340,4 +342,5 @@ if (document.querySelector(".site-header")) {
   initCart();
   initHoverImages();
   initContacts();
+  reveal();
 }
