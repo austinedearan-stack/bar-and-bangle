@@ -1,0 +1,26 @@
+window.BRAND = {
+  name: "Bar and Bangle!",
+  key: "bb",
+  pieces: ["piece", "pieces"],
+  footerNote: "Enamel, acrylic and cloisonné bangles, and wire arm cuffs.",
+  social: [
+    { label: "Instagram", handle: "@bar.and.bangle", href: "https://www.instagram.com/bar.and.bangle" },
+    { label: "TikTok", handle: "@bar.and.bangle", href: "https://www.tiktok.com/@bar.and.bangle" },
+  ],
+  size: { label: "Size", options: ["Small", "Medium", "Large", "Adjustable", "One size"] },
+  style: { label: "Material", options: ["Enamel", "Acrylic", "Cloisonné", "Wire", "Beaded", "Rhinestone"] },
+  colours: [
+    { name: "Gold", hex: "#d9ae4e" },
+    { name: "Silver", hex: "#cfd0d6" },
+    { name: "Pink", hex: "#ff6fb5" },
+    { name: "Red", hex: "#d63a4a" },
+    { name: "Orange", hex: "#e8792e" },
+    { name: "Amber", hex: "#c98524" },
+    { name: "Green", hex: "#3f9d6a" },
+    { name: "Turquoise", hex: "#36bfc0" },
+    { name: "Lilac", hex: "#b79ae6" },
+    { name: "Cream", hex: "#efe3c8" },
+    { name: "Black", hex: "#18161a" },
+    { name: "Multicolour", hex: "" },
+  ],
+};

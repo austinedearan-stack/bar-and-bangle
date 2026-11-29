@@ -1,0 +1,19 @@
+name = "bar-and-bangle"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+run_worker_first = ["/api/*", "/img/*", "/p/*", "/shop/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bar-and-bangle"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[vars]
+MPESA_ENV = "sandbox"
+MPESA_TRANSACTION_TYPE = "CustomerPayBillOnline"

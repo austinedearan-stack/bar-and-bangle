@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Bar and Bangle!</title>
+  <meta name="description" content="Contact Bar and Bangle! on WhatsApp, email, Instagram or TikTok.">
+  <meta name="theme-color" content="#1d040c">
+  <link rel="icon" href="/assets/images/favicon-32.png" type="image/png">
+  <script src="/js/brand.js"></script>
+  <script src="/js/layout.js"></script>
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+  <site-header></site-header>
+  <main>
+    <div class="page-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Contact</span></nav>
+        <h1>Contact</h1>
+      </div>
+    </div>
+    <div class="wrap contact-layout">
+      <div class="channels" id="channels"></div>
+      <form class="summary" id="enquiry" novalidate>
+        <h2>Send a message</h2>
+        <label class="field"><span>Name</span><input class="input" name="name" autocomplete="name" maxlength="80" required></label>
+        <label class="field"><span>Message</span><textarea class="input" name="message" maxlength="1000" required></textarea></label>
+        <p class="form-error" id="enquiry-error" role="alert"></p>
+        <button class="btn btn-primary" type="submit" data-channel="whatsapp" id="send-wa" hidden>Send on WhatsApp</button>
+        <button class="btn btn-outline" type="submit" data-channel="email" id="send-mail" hidden>Send by email</button>
+      </form>
+    </div>
+  </main>
+  <site-footer></site-footer>
+  <script type="module" src="/js/contact.js"></script>
+</body>
+</html>

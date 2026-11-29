@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bar and Bangle!</title>
+  <meta name="description" content="">
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="Bar and Bangle!">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="">
+  <meta property="og:url" content="">
+  <meta name="theme-color" content="#1d040c">
+  <link rel="icon" href="/assets/images/favicon-32.png" type="image/png">
+  <script src="/js/brand.js"></script>
+  <script src="/js/layout.js"></script>
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+  <site-header></site-header>
+
+  <main>
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb" id="crumbs" style="margin:28px 0 0"><a href="/">Home</a><span>/</span><a href="/shop">Shop</a></nav>
+      <div class="product-layout" id="product">
+        <div><div class="gallery-main skeleton"></div></div>
+        <div></div>
+      </div>
+    </div>
+
+    <section class="section" id="related-section" hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="related-title">More from the collection</h2>
+          <a class="link-arrow" id="related-link" href="/shop">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="product-grid" id="related"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo">
+    <button class="icon-btn" type="button" id="lightbox-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <img alt="">
+  </div>
+
+  <site-footer></site-footer>
+  <script type="module" src="/js/product.js"></script>
+</body>
+</html>

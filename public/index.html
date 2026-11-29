@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bar and Bangle!</title>
+  <meta name="description" content="Enamel, acrylic and cloisonné bangles, and wire arm cuffs. Prices in KSh.">
+  <meta name="theme-color" content="#1d040c">
+  <link rel="icon" href="/assets/images/favicon-32.png" type="image/png">
+  <script src="/js/brand.js"></script>
+  <script src="/js/layout.js"></script>
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+  <site-header></site-header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Bangles &amp; arm cuffs</p>
+          <h1 class="brand-title">Bar and Bangle!</h1>
+          <p class="hero-lead">Enamel, acrylic and cloisonné bangles, and wire arm cuffs.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/shop">Shop the collection</a>
+            <a class="btn btn-outline" href="/contact">Contact</a>
+          </div>
+          <dl class="hero-meta" id="hero-meta" hidden>
+            <div><dt>In stock</dt><dd class="num" data-stat="stock"></dd></div>
+            <div><dt>Price from</dt><dd class="num" data-stat="price"></dd></div>
+            <div><dt>Categories</dt><dd class="num" data-stat="categories"></dd></div>
+          </dl>
+        </div>
+        <div class="hero-image" id="hero-media">
+          <img src="/assets/images/products/enamel-bangles-stack.jpg" alt="Two tall stacks of glossy enamel bangles in pink, turquoise and lilac, set with rhinestones" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="colour-section" hidden>
+      <div class="wrap">
+        <div class="section-head"><h2>Shop by colour</h2></div>
+        <div class="colour-picks" id="colour-picks"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><h2>Shop by category</h2></div>
+        <div class="category-list" id="categories"></div>
+      </div>
+    </section>
+
+    <section class="section" id="latest-section">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>New in</h2>
+          <a class="link-arrow" href="/shop">View all <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="product-grid" id="latest"><div class="card-skel"></div><div class="card-skel"></div><div class="card-skel"></div><div class="card-skel"></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="statement">
+          <img src="/assets/images/logo.jpg" alt="Bar and Bangle! logo: gold balloon lettering above a gold leopard" loading="lazy">
+          <div>
+            <p class="eyebrow">The house</p>
+            <p class="statement-text">We had a vision, luxury.</p>
+            <a class="link-arrow" href="/about">About us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

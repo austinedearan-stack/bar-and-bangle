@@ -1,0 +1,16 @@
+{
+  "name": "bar-and-bangle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8788",
+    "db:migrate": "wrangler d1 migrations apply bar-and-bangle --local",
+    "db:migrate:remote": "wrangler d1 migrations apply bar-and-bangle --remote",
+    "seed": "node scripts/seed.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.169.0"
+  }
+}

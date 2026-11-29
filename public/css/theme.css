@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..900,0..100&family=Jost:wght@400;500;600&display=swap");
+
+:root {
+  --bg: #1d040c;
+  --surface: #2a0917;
+  --surface-2: #3a1024;
+  --band: #2b0a2c;
+  --line: rgba(232, 196, 120, 0.2);
+  --line-strong: rgba(232, 196, 120, 0.42);
+  --text: #f7ecdf;
+  --muted: #cdb7c0;
+  --faint: #9a8590;
+  --primary: #ff7cc3;
+  --primary-strong: #d91f85;
+  --primary-ink: #ffffff;
+  --accent: #e3bb62;
+  --accent-hover: #f0cd7c;
+  --accent-ink: #1d040c;
+  --ok: #5fd3a0;
+  --sold: #ff6b6b;
+  --hidden: #a8939c;
+  --warn: #f0b64c;
+  --chip-ink: #1d040c;
+  --h0: #5ec8e5;
+  --h1: #f0b64c;
+  --h2: #b79ae6;
+  --h3: #5fd3a0;
+  --h4: #ff8a70;
+  --h5: #dcd464;
+  --h6: #ff7cc3;
+  --h7: #7fd8d0;
+  --radius: 6px;
+  --wrap: 1320px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Jost", "Helvetica Neue", Arial, sans-serif;
+  --display-weight: 800;
+  --display-tracking: -0.01em;
+  --rule: 1px solid var(--line-strong);
+  --gold-gloss: linear-gradient(120deg, #8f5d16 0%, #e3bb62 22%, #fff1c4 40%, #e8b84f 58%, #9a6a1c 80%, #e3bb62 100%);
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #fbf3ea;
+  --surface: #ffffff;
+  --surface-2: #f4e7da;
+  --band: #f7e1ea;
+  --line: rgba(122, 72, 20, 0.2);
+  --line-strong: rgba(122, 72, 20, 0.4);
+  --text: #2a0917;
+  --muted: #6d4a57;
+  --faint: #9a7a85;
+  --primary: #c2187a;
+  --primary-strong: #c2187a;
+  --accent: #96680f;
+  --accent-hover: #7d5608;
+  --ok: #1f8f5a;
+  --sold: #c8413e;
+  --hidden: #7d6a72;
+  --warn: #a8730f;
+  --h0: #3aa9c9;
+  --h1: #dc9a26;
+  --h2: #9a7ad6;
+  --h3: #3fb884;
+  --h4: #ee6f52;
+  --h5: #b9b235;
+  --h6: #ee5fa9;
+  --h7: #4fbdb4;
+  color-scheme: light;
+}
+
+h1, h2, h3, .statement-text, .brand-mark { font-variation-settings: "SOFT" 100; }
+
+.eyebrow, .site-footer h3, .filter-group h3, .channel .label { letter-spacing: 0.2em; }
+
+.brand-mark, .brand-title {
+  background: var(--gold-gloss);
+  background-size: 220% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 7s linear infinite;
+}
+.brand-mark { font-size: 24px; }
+@keyframes shimmer { to { background-position: -220% 0; } }
+
+.btn { border-radius: 999px; letter-spacing: 0.03em; }
+.btn-primary, .cart-count {
+  background: var(--gold-gloss);
+  color: #1d040c;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), inset 0 -2px 6px rgba(90, 50, 0, 0.35);
+}
+.btn-primary:hover { background: var(--gold-gloss); filter: brightness(1.08); }
+.cart-link, .icon-btn, .select, .seg, .qty { border-radius: 999px; }
+.size-chip { border-radius: 999px; }
+.input { border-radius: 10px; }
+
+.hero { background: var(--band); border-bottom: var(--rule); }
+.hero h1 { font-size: clamp(48px, 7vw, 96px); max-width: none; }
+.page-head { background: var(--band); border-bottom: var(--rule); }
+.site-header { border-bottom: var(--rule); }
+.site-footer { border-top: var(--rule); }
+
+.card-media, .hero-image, .mosaic a, .gallery-main, .statement img { border-radius: 14px; }
+.card-add:hover { background: var(--gold-gloss); color: #1d040c; }
+.statement, .finder, .summary, .panel, .tile, .cart-toast { border-radius: 14px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-mark, .brand-title { animation: none; }
+}

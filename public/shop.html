@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Bar and Bangle!</title>
+  <meta name="description" content="Browse the Bar and Bangle! collection by category, size, material and colour. Prices in KSh.">
+  <meta name="theme-color" content="#1d040c">
+  <link rel="icon" href="/assets/images/favicon-32.png" type="image/png">
+  <script src="/js/brand.js"></script>
+  <script src="/js/layout.js"></script>
+  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/theme.css">
+</head>
+<body>
+  <site-header></site-header>
+
+  <main>
+    <div class="page-head">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span>Shop</span></nav>
+        <div class="page-head-row">
+          <div>
+            <h1 id="page-title">Shop all</h1>
+            <p class="count num" id="result-count">&nbsp;</p>
+          </div>
+          <div class="toolbar">
+            <label class="visually-hidden" for="sort">Sort</label>
+            <select class="select" id="sort">
+              <option value="new">Newest</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+            <button class="btn btn-outline btn-sm filters-toggle" type="button" id="filters-open">Filters</button>
+          </div>
+        </div>
+        <nav class="category-links" id="category-links" aria-label="Categories"></nav>
+      </div>
+    </div>
+
+    <div class="wrap shop-layout">
+      <aside class="filters" id="filters" aria-label="Filters">
+        <div class="filters-head">
+          <h2>Filters</h2>
+          <button class="icon-btn" type="button" id="filters-close" aria-label="Close filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+
+        <div class="filter-top">
+          <label class="check"><input type="checkbox" id="f-sold"> Include sold out</label>
+          <button class="clear-filters" type="button" id="f-clear">Clear filters</button>
+        </div>
+
+        <div class="filter-group" id="g-colour" hidden>
+          <h3>Colour</h3>
+          <div class="toggle-set" id="f-colour"></div>
+        </div>
+
+        <div class="filter-group" id="g-size" hidden>
+          <h3 id="h-size">Size</h3>
+          <div class="toggle-set" id="f-size"></div>
+        </div>
+
+        <div class="filter-group" id="g-style" hidden>
+          <h3 id="h-style">Style</h3>
+          <div class="toggle-set" id="f-style"></div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Price <span class="filter-unit">KSh</span></h3>
+          <div class="range">
+            <input class="input num" type="number" inputmode="numeric" step="50" min="0" placeholder="Min" id="f-price-min" aria-label="Minimum price">
+            <span>to</span>
+            <input class="input num" type="number" inputmode="numeric" step="50" min="0" placeholder="Max" id="f-price-max" aria-label="Maximum price">
+          </div>
+        </div>
+      </aside>
+
+      <section aria-label="Products">
+        <div class="product-grid cols-3" id="grid"><div class="card-skel"></div><div class="card-skel"></div><div class="card-skel"></div><div class="card-skel"></div><div class="card-skel"></div><div class="card-skel"></div></div>
+        <div class="empty" id="empty" hidden>
+          <h2>Nothing matches these filters</h2>
+          <button class="btn btn-outline btn-sm" type="button" id="empty-clear">Clear filters</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <site-footer></site-footer>
+  <script type="module" src="/js/shop.js"></script>
+</body>
+</html>

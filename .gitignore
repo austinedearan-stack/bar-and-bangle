@@ -1,14 +1,4 @@
-# Source images and mood references (kept locally, never deployed)
+node_modules/
+.wrangler/
+.dev.vars
 _reference/
-
-# OS and editor files
-.DS_Store
-Thumbs.db
-desktop.ini
-.vscode/
-.idea/
-*.swp
-
-# Logs and temp
-*.log
-.tmp/
